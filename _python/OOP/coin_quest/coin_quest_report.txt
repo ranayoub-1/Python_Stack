@@ -1,0 +1,183 @@
+The Coin Quest Assignment
+
+1. Run the Starter Code
+
+What error or strange behavior do you see?
+
+AttributeError: 'Hero' object has no attribute 'coins'.
+
+
+Which line seems connected to the problem?
+
+Line 27:
+self.coins += amount
+
+
+What do you think might be wrong?
+
+I think the Hero object does not have a coins attribute.
+The coins are stored in the Backpack class.
+
+
+2. Try a Weak Prompt
+
+Weak Prompt:
+
+Fix this code.
+
+
+AI Response Summary:
+
+The AI provided the full corrected code.
+It fixed the collect() and gift_coins() methods.
+It also added return self to add_coins().
+
+
+Was the answer clear?
+
+Yes, the answer was clear, but the explanation was short.
+
+
+Did it explain the OOP problem?
+
+It explained the problem briefly, but it did not
+explain the OOP concepts in detail.
+
+
+Did it help you learn, or did it mostly give you code?
+
+It mostly gave me corrected code instead of helping
+me understand each problem in detail.
+
+
+
+3. Write an Improved Prompt
+
+Role:
+
+Act as a beginner-friendly Python OOP code reviewer.
+
+Context:
+
+I am learning Python OOP.
+I have studied classes, attributes, methods, method chaining,
+and association between classes.
+
+I am working on a small game called Coin Quest.
+Each hero has a backpack that stores coins.
+
+When I run the code, I get this error:
+
+AttributeError: 'Hero' object has no attribute 'coins'.
+
+I want to understand the mistakes, not just copy the corrected code.
+
+Task:
+
+Review the code and identify the OOP issues.
+
+Focus on:
+Classes
+Attributes
+Methods
+Method chaining
+Association between classes
+
+Explain the root cause of each issue.
+Suggest the smallest possible fix.
+Do not rewrite the entire program.
+
+Format:
+
+Use simple English.
+
+Use a table with these columns:
+Issue
+OOP Concept
+Root Cause
+Minimal Fix
+
+Then give me two simple test steps.
+
+
+AI Response Summary:
+
+The AI identified two main bugs and one possible improvement.
+
+The first problem was in the collect() method because
+the coins attribute belongs to the Backpack class.
+
+The second problem was in the gift_coins() method because
+the gifted coins were not removed from the sender's backpack.
+
+The possible improvement was adding return self to
+add_coins() to support method chaining.
+
+The AI explained the OOP concepts and suggested small fixes.
+It also provided two test steps without rewriting the
+entire program.
+
+
+4. Compare the Answers
+
+Which prompt gave a better explanation?
+
+The improved prompt gave a better explanation because
+it explained each problem, its cause, and how to fix it.
+
+
+Which prompt helped you understand OOP better?
+
+The improved prompt helped me understand OOP better
+because it explained the relationship between the Hero
+and Backpack classes, attributes, methods, and method chaining.
+
+
+What extra context made the improved prompt stronger?
+
+The improved prompt included my learning level,
+the error message, the game description, the OOP concepts,
+and the format I wanted for the answer.
+
+
+
+5. Fix One Issue
+
+Which issue did I fix?
+
+I fixed the AttributeError in the collect() method.
+
+
+Original line:
+
+self.coins += amount
+
+
+Fixed line:
+
+self.backpack.add_coins(amount)
+
+
+Why did I make this change?
+
+The coins attribute belongs to the Backpack class,
+not the Hero class.
+
+I used the associated Backpack object to add coins.
+
+
+New Output:
+
+Lina's backpack has 35 coins
+Omar's backpack has 20 coins
+
+
+What happened after the fix?
+
+The program ran successfully without any errors.
+
+However, the gift_coins() method still has a logical
+problem because it does not remove coins from the
+sender's backpack.
+
+I fixed only one issue as required by the assignment.
